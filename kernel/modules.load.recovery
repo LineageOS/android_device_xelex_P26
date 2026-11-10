@@ -1,4 +1,4 @@
-mtk_touchscreen_hodafonehw.ko
+synaptics_dsx.ko
 mkp.ko
 bootprof.ko
 dbgtop-drm.ko
@@ -10,7 +10,7 @@ monitor_hang.ko
 mtk_printk_ctrl.ko
 log_store.ko
 nvmem_mtk-devinfo.ko
-panel-q30-hd1440-lcm-dsi-vdo.ko
+panel-jdi-panorama.ko
 mtk_wdt.ko
 sec-rng.ko
 device-apc-common.ko
@@ -93,8 +93,9 @@ blocktag.ko
 pidmap.ko
 mtk-pmic-keys.ko
 mtk-kpd.ko
-aw95016.ko
-synaptics_dsx_keyboard.ko
+gpio-pca953x.ko
+matrix-keymap.ko
+gpio-matrix-keypad.ko
 regulator-vibrator.ko
 i2c-mt65xx.ko
 rtc-mt6397.ko
@@ -166,7 +167,6 @@ mtk_rpmsg_mbox.ko
 mtk-mbox.ko
 mtk_tinysys_ipi.ko
 upm6722.ko
-hodafone_battery.ko
 clk-disable-unused.ko
 mtk-pm-domain-disable-unused.ko
 sec.ko
