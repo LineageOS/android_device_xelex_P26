@@ -12,7 +12,8 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # Keylayout
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/idc/touch_kbd.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/touch_kbd.idc
+    $(LOCAL_PATH)/configs/idc/touch_display.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/touch_display.idc \
+    $(LOCAL_PATH)/configs/idc/touch_keypad.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/touch_keypad.idc
 
 # Overlays
 PRODUCT_PACKAGES += \
