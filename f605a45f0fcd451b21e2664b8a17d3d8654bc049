@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "1f642188_5ef0fdaf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 38958
+      },
+      "writtenOn": "2026-12-08T10:30:04Z",
+      "side": 1,
+      "message": "Updated to `Assisted-by: LLM` in patch set 2.",
+      "parentUuid": "618fd0a4_3bb88006",
+      "revId": "f605a45f0fcd451b21e2664b8a17d3d8654bc049",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "9894c8f1_76fff997",
         "filename": "configs/display/display_port_0.xml",
         "patchSetId": 1
@@ -66,6 +84,24 @@
       "writtenOn": "2026-12-08T10:20:55Z",
       "side": 1,
       "message": "Change to DisplayConfigs",
+      "revId": "f605a45f0fcd451b21e2664b8a17d3d8654bc049",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42af5675_0b1d5222",
+        "filename": "device.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 38958
+      },
+      "writtenOn": "2026-12-08T10:30:04Z",
+      "side": 1,
+      "message": "Changed the comment to `# DisplayConfigs` in patch set 2.",
+      "parentUuid": "8be30b5d_cf3256b9",
       "revId": "f605a45f0fcd451b21e2664b8a17d3d8654bc049",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
