@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "618fd0a4_3bb88006",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-08T10:20:55Z",
+      "side": 1,
+      "message": "Use Assisted-by: LLM : (Model Name, optional but can be kept if needed) as per charter",
+      "revId": "f605a45f0fcd451b21e2664b8a17d3d8654bc049",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9894c8f1_76fff997",
+        "filename": "configs/display/display_port_0.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-08T10:20:55Z",
+      "side": 1,
+      "message": "From where are these displayconfigs pulled?",
+      "revId": "f605a45f0fcd451b21e2664b8a17d3d8654bc049",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8be30b5d_cf3256b9",
+        "filename": "device.mk",
+        "patchSetId": 1
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-08T10:20:55Z",
+      "side": 1,
+      "message": "Change to DisplayConfigs",
+      "revId": "f605a45f0fcd451b21e2664b8a17d3d8654bc049",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
