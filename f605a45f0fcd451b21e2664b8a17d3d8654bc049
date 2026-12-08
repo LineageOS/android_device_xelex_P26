@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a32eefbe_dce4dc74",
+        "filename": "configs/display/display_port_0.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-08T10:36:45Z",
+      "side": 1,
+      "message": "Thats not the right way, pull the stock displayconfig from P26 and make whatever changes u want on top and update, also drop the proprietary-files tracking of the same once u do that",
+      "parentUuid": "f3f0f06d_45aa5cfc",
+      "revId": "f605a45f0fcd451b21e2664b8a17d3d8654bc049",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8be30b5d_cf3256b9",
         "filename": "device.mk",
         "patchSetId": 1
