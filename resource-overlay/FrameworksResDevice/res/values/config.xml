@@ -14,4 +14,54 @@
          or a single SIM device can have 1 phones/logical modems, but 2 physical slots (one eSIM
          and one pSIM) -->
     <integer name="config_num_physical_slots">2</integer>
+
+    <!-- Keep the backlight steady near darkness and increase it gradually as
+         the ambient light sensor reports brighter conditions. -->
+    <integer-array name="config_autoBrightnessLevels">
+        <item>1</item>
+        <item>2</item>
+        <item>4</item>
+        <item>8</item>
+        <item>14</item>
+        <item>25</item>
+        <item>40</item>
+        <item>85</item>
+        <item>128</item>
+        <item>256</item>
+        <item>384</item>
+        <item>512</item>
+        <item>640</item>
+        <item>768</item>
+        <item>896</item>
+        <item>1024</item>
+        <item>2048</item>
+        <item>4096</item>
+    </integer-array>
+
+    <!-- Backlight levels (0–255), starting with the value at 0 lux. -->
+    <integer-array name="config_autoBrightnessLcdBacklightValues">
+        <item>8</item>
+        <item>8</item>
+        <item>11</item>
+        <item>15</item>
+        <item>24</item>
+        <item>42</item>
+        <item>48</item>
+        <item>52</item>
+        <item>58</item>
+        <item>64</item>
+        <item>102</item>
+        <item>104</item>
+        <item>110</item>
+        <item>116</item>
+        <item>122</item>
+        <item>128</item>
+        <item>134</item>
+        <item>182</item>
+        <item>255</item>
+    </integer-array>
+    <!-- Keep the last ambient level through screen-off. Only initial sampling
+         waits for the sensor to stabilize when no previous reading exists. -->
+    <integer name="config_lightSensorWarmupTime">2000</integer>
+    <bool name="config_autoBrightnessResetAmbientLuxAfterWarmUp">false</bool>
 </resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<displayConfiguration>
+    <autoBrightness enabled="true">
+        <brighteningLightDebounceMillis>2000</brighteningLightDebounceMillis>
+        <darkeningLightDebounceMillis>3000</darkeningLightDebounceMillis>
+    </autoBrightness>
+    <screenBrightnessRampFastDecrease>0.40</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>0.40</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>0.16</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>0.13</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>2000</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>1600</screenBrightnessRampDecreaseMaxMillis>
+</displayConfiguration>
