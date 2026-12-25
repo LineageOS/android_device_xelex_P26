@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<device name="Android">
+    <!-- Display & peripheral estimates (to be refined on hardware rail if needed) -->
+    <item name="ambient.on">80</item>
+    <item name="screen.on">80</item>
+    <item name="screen.full">380</item>
+    <item name="bluetooth.active">140</item>
+    <item name="bluetooth.on">0.03</item>
+    <item name="wifi.on">0.12</item>
+    <item name="wifi.active">328.8</item>
+    <item name="wifi.scan">58.63</item>
+    <item name="audio">25</item>
+    <item name="video">80</item>
+    <item name="camera.flashlight">100</item>
+    <item name="camera.avg">450</item>
+    <item name="gps.on">45</item>
+
+    <!-- Cellular radio estimates -->
+    <item name="radio.active">125.75</item>
+    <item name="radio.scanning">87.8</item>
+    <array name="radio.on">
+        <value>3.0</value>
+        <value>1.5</value>
+    </array>
+
+    <!-- MediaTek Helio G99 (MT6789): 6x Cortex-A55 (policy0) + 2x Cortex-A76 (policy6) -->
+    <array name="cpu.clusters.cores">
+        <value>6</value>
+        <value>2</value>
+    </array>
+
+    <array name="cpu.core_speeds.cluster0">
+        <value>500000</value>
+        <value>650000</value>
+        <value>700000</value>
+        <value>750000</value>
+        <value>800000</value>
+        <value>850000</value>
+        <value>900000</value>
+        <value>950000</value>
+        <value>1000000</value>
+        <value>1050000</value>
+        <value>1100000</value>
+        <value>1150000</value>
+        <value>1200000</value>
+        <value>1250000</value>
+        <value>1300000</value>
+        <value>1350000</value>
+        <value>1400000</value>
+        <value>1450000</value>
+        <value>1500000</value>
+        <value>1600000</value>
+        <value>1700000</value>
+        <value>1800000</value>
+        <value>1900000</value>
+        <value>2000000</value>
+    </array>
+
+    <array name="cpu.core_power.cluster0">
+        <value>10.83</value>
+        <value>12.16</value>
+        <value>13.33</value>
+        <value>14.16</value>
+        <value>15.33</value>
+        <value>15.83</value>
+        <value>16.50</value>
+        <value>17.33</value>
+        <value>18.16</value>
+        <value>19.00</value>
+        <value>19.66</value>
+        <value>20.00</value>
+        <value>20.33</value>
+        <value>20.66</value>
+        <value>21.00</value>
+        <value>21.33</value>
+        <value>21.66</value>
+        <value>22.00</value>
+        <value>22.50</value>
+        <value>23.50</value>
+        <value>24.50</value>
+        <value>25.33</value>
+        <value>26.33</value>
+        <value>27.33</value>
+    </array>
+
+    <array name="cpu.core_speeds.cluster1">
+        <value>725000</value>
+        <value>800000</value>
+        <value>900000</value>
+        <value>1000000</value>
+        <value>1100000</value>
+        <value>1200000</value>
+        <value>1300000</value>
+        <value>1400000</value>
+        <value>1500000</value>
+        <value>1600000</value>
+        <value>1700000</value>
+        <value>1800000</value>
+        <value>1900000</value>
+        <value>2000000</value>
+        <value>2100000</value>
+        <value>2200000</value>
+    </array>
+
+    <array name="cpu.core_power.cluster1">
+        <value>15.0</value>
+        <value>19.0</value>
+        <value>23.0</value>
+        <value>27.0</value>
+        <value>32.0</value>
+        <value>36.0</value>
+        <value>41.5</value>
+        <value>46.0</value>
+        <value>50.0</value>
+        <value>58.0</value>
+        <value>67.5</value>
+        <value>75.0</value>
+        <value>80.0</value>
+        <value>85.0</value>
+        <value>95.5</value>
+        <value>110.0</value>
+    </array>
+
+    <item name="cpu.suspend">5</item>
+    <item name="cpu.idle">10</item>
+    <item name="cpu.active">3</item>
+    <item name="cpu.cluster_power.cluster0">0</item>
+    <item name="cpu.cluster_power.cluster1">1.16</item>
+
+    <array name="memory.bandwidths">
+        <value>22.7</value>
+    </array>
+
+    <item name="battery.capacity">3900</item>
+
+    <array name="wifi.batchedscan">
+        <value>.0002</value>
+        <value>.002</value>
+        <value>.02</value>
+        <value>.2</value>
+        <value>2</value>
+    </array>
+</device>
