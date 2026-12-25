@@ -20,7 +20,8 @@ PRODUCT_PACKAGES += \
     FrameworksResDevice \
     LineageSDKResDevice \
     SettingsResDevice \
-    SystemUIOverlayTarget
+    SystemUIOverlayTarget \
+    WifiResDevice
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \

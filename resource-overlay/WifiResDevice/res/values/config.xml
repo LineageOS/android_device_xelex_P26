@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Pass WifiNetworkSelector target BSSID to wpa_supplicant so Android dynamically
+         selects the highest-throughput available band (5 GHz 802.11ac vs 2.4 GHz 802.11n)
+         while preserving AOSP default RSSI entry/exit safety thresholds (-77/-80 dBm). -->
+    <bool translatable="false" name="config_wifiNetworkSelectionSetTargetBssid">true</bool>
+</resources>
